@@ -1,24 +1,24 @@
 package com.pluralsight.models;
 
 public class Product {
-    private int producId;
+    private int productId;
     private String productName;
     private double unitPrice;
-    private int unitInStock;
+    private int unitsInStock;
 
-    public Product(int producId, String productName, double unitPrice, int unitInStock) {
-        this.producId = producId;
+    public Product(int productId, String productName, double unitPrice, int unitInStock) {
+        this.productId = productId;
         this.productName = productName;
         this.unitPrice = unitPrice;
-        this.unitInStock = unitInStock;
+        this.unitsInStock = unitsInStock;
     }
 
-    public int getProducId() {
-        return producId;
+    public int getProductId() {
+        return productId;
     }
 
-    public void setProducId(int producId) {
-        this.producId = producId;
+    public void setProductId(int productId) {
+        this.productId = productId;
     }
 
     public String getProductName() {
@@ -37,21 +37,20 @@ public class Product {
         this.unitPrice = unitPrice;
     }
 
-    public int getUnitInStock() {
-        return unitInStock;
+    public int getUnitsInStock() {
+        return unitsInStock;
     }
 
-    public void setUnitInStock(int unitInStock) {
-        this.unitInStock = unitInStock;
+    public void setUnitsInStock(int unitsInStock) {
+        this.unitsInStock = unitsInStock;
     }
 
     @Override
     public String toString() {
-        return "Product{" +
-                "producId=" + producId +
-                ", productName='" + productName + '\'' +
-                ", unitPrice=" + unitPrice +
-                ", unitInStock=" + unitInStock +
-                '}';
+        return "product ID: " + productId +
+                "\n Name: " + productName + '\'' +
+                "\n UnitPrice: " + unitPrice +
+                "\n UnitsInStock: " + unitsInStock +
+                "\n -------------------- ";
     }
 }
